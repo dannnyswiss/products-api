@@ -12,7 +12,7 @@ products and looks one up by id. It started from Microsoft's Web API tutorial an
 ## Run it
 
 You need Windows, Visual Studio 2022 with the web workload, and the .NET Framework 4.8.1 Developer Pack.
-Open `ProductsApp461.sln`, start the `ProductsApp` project, and run the tests from Test Explorer.
+Open `ProductsApi.sln`, start the `ProductsApp` project, and run the tests from Test Explorer.
 
 ## License
 
